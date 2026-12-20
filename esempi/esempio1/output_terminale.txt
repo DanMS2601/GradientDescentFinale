@@ -1,0 +1,18 @@
+--- Parametri inseriti ---
+Funzione: x^2 + y^2
+Punto iniziale: (1.7, -1.45)
+Passo: 0.18  Soglia: 0.01  Max iter: 50
+Dominio: [-2, 2] x [-2, 2]
+
+--- Discesa del gradiente ---
+k=    0  p=(1.700000e+00, -1.450000e+00)  f=4.992500e+00  |grad|=4.468781e+00
+k=   10  p=(1.959967e-02, -1.671736e-02)  f=6.636171e-04  |grad|=5.152153e-02
+k=   14  p=(3.288278e-03, -2.804708e-03)  f=1.867916e-05  |grad|=8.643879e-03
+
+Posizione finale pE=(0.00328828, -0.00280471)  f(pE)=1.86792e-05
+Iterazioni eseguite: 14
+Motivo di arresto: norma del gradiente sotto la soglia (convergenza)
+Punti salvati nella traiettoria: 15
+
+Apertura finestra 3D (premi Esc per chiudere)...
+

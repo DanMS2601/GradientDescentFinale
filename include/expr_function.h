@@ -53,9 +53,9 @@ private:
     double x;  
     double y;
     // Smart pointer alla tabella dei simboli 
-    std::unique_ptr<exprtk::symbol_table<double>> symbols_;  
+    std::unique_ptr<exprtk::symbol_table<double>> symbols;  
     // Smart pointer all'espressione matematica gia preparata da ExprTk
-    std::unique_ptr<exprtk::expression<double>> expr_;       
+    std::unique_ptr<exprtk::expression<double>> expr;       
 };
 
 #endif  

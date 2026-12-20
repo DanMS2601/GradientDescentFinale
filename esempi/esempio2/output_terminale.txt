@@ -1,0 +1,21 @@
+--- Parametri inseriti ---
+Funzione: x^2 - y^2
+Punto iniziale: (1.2, 0.2)
+Passo: 0.15  Soglia: 0.01  Max iter: 40
+Dominio: [-2, 2] x [-2, 2]
+
+--- Discesa del gradiente ---
+k=    0  p=(1.200000e+00, 2.000000e-01)  f=1.400000e+00  |grad|=2.433105e+00
+k=   10  p=(3.389703e-02, 2.757170e+00)  f=-7.600837e+00  |grad|=5.514756e+00
+k=   20  p=(9.575077e-04, 3.800993e+01)  f=-1.444755e+03  |grad|=7.601986e+01
+k=   30  p=(2.703498e-05, 5.239991e+02)  f=-2.745751e+05  |grad|=1.047998e+03
+k=   40  p=(5.207110e-06, 7.223773e+03)  f=-5.218289e+07  |grad|=1.444755e+04
+
+Posizione finale pE=(5.20711e-06, 7223.77)  f(pE)=-5.21829e+07
+Iterazioni eseguite: 40
+Motivo di arresto: raggiunto il numero massimo di iterazioni
+Punti salvati nella traiettoria: 41
+
+Apertura finestra 3D (premi Esc per chiudere)...
+
+Avviso: la traiettoria esce dal dominio visualizzato (visibile solo in parte).
