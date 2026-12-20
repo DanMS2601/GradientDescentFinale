@@ -1,0 +1,3 @@
+/home/danie/progetti/GradientDescentFinale/build/CMakeFiles/gradient_descent.dir
+/home/danie/progetti/GradientDescentFinale/build/CMakeFiles/edit_cache.dir
+/home/danie/progetti/GradientDescentFinale/build/CMakeFiles/rebuild_cache.dir
